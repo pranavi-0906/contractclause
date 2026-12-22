@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ContractClause AI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand-wrap">
+          <div class="brand-mark">C</div>
+          <div>
+            <p class="eyebrow">Operations AI</p>
+            <h1>ContractClause</h1>
+          </div>
+        </div>
+
+        <div class="upload-card card">
+          <div class="section-header">
+            <span class="dot green"></span>
+            <span>Upload Contract</span>
+          </div>
+
+          <label class="upload-zone" for="contractUpload">
+            <input id="contractUpload" type="file" accept=".pdf,.doc,.docx" />
+            <div class="upload-icon">⇪</div>
+            <h3>Drop a PDF or DOCX here</h3>
+            <p>or click to browse</p>
+          </label>
+
+          <div class="file-meta">
+            <span class="label">Active file</span>
+            <strong id="fileName">ITMS_Maintenance_2026.pdf</strong>
+          </div>
+        </div>
+
+        <div class="nav-card card">
+          <div class="section-header">
+            <span class="dot blue"></span>
+            <span>Contracts</span>
+          </div>
+
+          <ul class="contract-list">
+            <li class="active">
+              <div>
+                <strong>ITMS Support</strong>
+                <small>Vendor: Orion Systems</small>
+              </div>
+              <span class="status success">Ready</span>
+            </li>
+            <li>
+              <div>
+                <strong>Cloud Ops</strong>
+                <small>Vendor: NileCloud</small>
+              </div>
+              <span class="status warning">Review</span>
+            </li>
+            <li>
+              <div>
+                <strong>Infra SLA</strong>
+                <small>Vendor: Hexa Core</small>
+              </div>
+              <span class="status neutral">Queued</span>
+            </li>
+          </ul>
+        </div>
+      </aside>
+
+      <main class="main-panel">
+        <header class="topbar card">
+          <div>
+            <p class="eyebrow">Contract review</p>
+            <h2>Application Maintenance Agreement</h2>
+          </div>
+
+          <div class="topbar-actions">
+            <button class="ghost-btn">Compare clause</button>
+            <button class="primary-btn">Export summary</button>
+          </div>
+        </header>
+
+        <section class="workspace-grid">
+          <div class="document-panel card">
+            <div class="panel-header">
+              <div>
+                <p class="eyebrow">Document preview</p>
+                <h3>Contract text</h3>
+              </div>
+              <span class="chip">OCR ready</span>
+            </div>
+
+            <div class="document-scroll">
+              <div class="document-page">
+                <div class="page-header">
+                  <div>
+                    <p class="muted">Agreement No.: AM-2026-118</p>
+                    <h4>IT Application Maintenance Services</h4>
+                  </div>
+                  <span class="badge">Confidential</span>
+                </div>
+
+                <p>
+                  This Agreement is entered into between Orion Systems Private Limited ("Vendor") and
+                  Northwind Financial Services ("Client"). The Vendor shall provide application
+                  maintenance, support, and issue resolution services for the client’s core lending
+                  platform, customer portal, and reporting middleware.
+                </p>
+
+                <h5>1. Scope of Services</h5>
+                <p>
+                  The Vendor shall maintain application availability of 99.9% for production systems,
+                  provide monthly patch validation, respond to critical incidents within 30 minutes, and
+                  resolve severity 1 issues within 4 hours. Service requests shall be tracked through the
+                  client’s ITSM system and reviewed in weekly governance meetings.
+                </p>
+
+                <h5>2. Service Levels and Commitments</h5>
+                <p>
+                  Response times shall be measured from ticket creation. Severity 1 incidents require
+                  on-call engineer response within 30 minutes and business recovery within 8 hours.
+                  Severity 2 and 3 incidents shall be addressed according to the agreed priority matrix.
+                  The Vendor shall maintain a support team with defined skill coverage for Java, .NET,
+                  Oracle, and AWS infrastructure.
+                </p>
+
+                <h5>3. Renewal and Termination</h5>
+                <p>
+                  The term of this Agreement shall commence on 01 July 2026 and continue for a period of
+                  24 months. Thereafter, the Agreement shall renew automatically for successive twelve-month
+                  periods unless terminated by either party with at least 60 days’ prior written notice.
+                  The Client may terminate this Agreement for material breach after providing 15 days to
+                  cure.
+                </p>
+
+                <h5>4. Confidentiality and Data Protection</h5>
+                <p>
+                  All confidential information disclosed by the Client shall be protected under mutually
+                  agreed security standards. The Vendor shall not share personal or financial data with
+                  subcontractors except under written approval and encryption at rest controls. Data access
+                  shall be limited to named support personnel and audited quarterly.
+                </p>
+
+                <h5>5. Payment Terms</h5>
+                <p>
+                  Annual maintenance fees are fixed at $168,000 inclusive of support and incident handling.
+                  Payment shall be due within 30 days of invoice. Any change in scope shall require a written
+                  amendment signed by both parties.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="summary-panel card">
+            <div class="panel-header">
+              <div>
+                <p class="eyebrow">AI extraction</p>
+                <h3>Summary & obligations</h3>
+              </div>
+              <button class="mini-btn">Refresh</button>
+            </div>
+
+            <div class="summary-grid">
+              <div class="summary-card highlight">
+                <span class="label">Contract owner</span>
+                <strong>Northwind Financial</strong>
+              </div>
+              <div class="summary-card highlight">
+                <span class="label">Vendor</span>
+                <strong>Orion Systems</strong>
+              </div>
+              <div class="summary-card highlight">
+                <span class="label">Effective date</span>
+                <strong>01 Jul 2026</strong>
+              </div>
+              <div class="summary-card highlight">
+                <span class="label">Renewal date</span>
+                <strong>01 Jul 2027</strong>
+              </div>
+            </div>
+
+            <div class="summary-block">
+              <div class="block-topline">
+                <h4>Critical clauses</h4>
+                <span class="tag green">High confidence</span>
+              </div>
+              <ul class="bullet-list">
+                <li>Application support includes 99.9% production uptime and 24x7 critical response coverage.</li>
+                <li>Severity 1 tickets require a 30-minute acknowledgment and restoration within 8 hours.</li>
+                <li>Contract auto-renews annually unless terminated with 60 days’ notice.</li>
+                <li>Confidentiality obligations apply to client data, financial records, and access logs.</li>
+              </ul>
+            </div>
+
+            <div class="summary-block">
+              <div class="block-topline">
+                <h4>Obligation checklist</h4>
+                <span class="tag amber">Needs review</span>
+              </div>
+
+              <div class="checklist">
+                <label><input type="checkbox" checked /> SLA response target is defined</label>
+                <label><input type="checkbox" checked /> Annual support fee is specified</label>
+                <label><input type="checkbox" /> Subcontractor approval clause needs legal review</label>
+                <label><input type="checkbox" /> Renewal notice timing must be validated</label>
+              </div>
+            </div>
+
+            <div class="summary-block output-block">
+              <div class="block-topline">
+                <h4>AI-generated narrative</h4>
+                <span class="tag blue">Editable</span>
+              </div>
+              <textarea id="summaryText" rows="7">The vendor is obligated to provide application maintenance, monitoring, issue resolution, and service support for the client's core platforms. Service levels include 99.9% uptime, 30-minute response to severity 1 incidents, and 8-hour recovery targets for critical production issues. The agreement commences on 01 July 2026 for a 24-month term with annual renewals unless either party provides 60 days' notice. Confidentiality, restricted data access, and payment obligations are clearly outlined, though subcontractor approval and renewal notice mechanics should be validated by legal and procurement teams.</textarea>
+            </div>
+
+            <div class="bottom-actions">
+              <button class="ghost-btn" id="exportCsvBtn">Export CSV</button>
+              <button class="ghost-btn" id="exportPdfBtn">Export PDF</button>
+              <button class="primary-btn">Save summary</button>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
